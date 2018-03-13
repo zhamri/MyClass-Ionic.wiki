@@ -2,7 +2,12 @@
 ```
 $ ionic
 $ ionic info
+$ ionic docs
+$ ionic signup
+$ ionic login
 $ ionic start --list
+$ ionic link
+$ ionic upload
 ```
 ## Creating New Project
 Examples:
