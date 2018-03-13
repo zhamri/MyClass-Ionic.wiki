@@ -29,3 +29,8 @@ $ npm install ionic cordova -g
 $ ionic -v
 $ cordova -v
 ``` 
+
+## Install Latest Ionic
+```
+$ npm install ionic@latest -g
+```
