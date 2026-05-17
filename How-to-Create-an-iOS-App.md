@@ -67,7 +67,7 @@ ionic -v
 ionic start myApp blank --type=angular
 ```
 
-Go inside project:
+Go inside the project:
 ```
 cd myApp
 ```
@@ -120,7 +120,7 @@ This opens:
 ## Step 7 — Run Simulator
 Inside Xcode:
 
-Choose simulator:
+Choose a simulator:
 - iPhone 16
 - iPhone SE
 - etc.
@@ -139,18 +139,22 @@ myApp/
 
  ## Example Simple Page
  ```html
- <ion-header>
+<ion-header>
   <ion-toolbar>
     <ion-title>
-      My First App
+      My First iOS App
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content class="ion-padding">
+
+  <h1>Welcome to Ionic SQM Class</h1>
+
   <ion-button expand="block">
     Click Me
   </ion-button>
+
 </ion-content>
 ```
 
