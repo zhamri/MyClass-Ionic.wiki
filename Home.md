@@ -57,6 +57,16 @@ ionic.io
 the CLOUD SERVICES + BUSINESS TOOLS
 ```
 
+## Important Technologies Related to Ionic
+
+| Technology      | Purpose                        |
+| --------------- | ------------------------------ |
+| Ionic Framework | UI/mobile framework            |
+| Capacitor       | Native bridge                  |
+| Angular         | Frontend framework             |
+| Apache Cordova  | Older native bridge            |
+| Appflow         | Ionic cloud deployment service |
+
 ## References:
 1. https://en.wikipedia.org/wiki/Ionic_(mobile_app_framework)
 1. https://github.com/ionic-team/ionic-framework
