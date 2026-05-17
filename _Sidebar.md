@@ -1,1 +1,0 @@
-[Ionic DevApp](https://bit.ly/ionic-dev-app)
