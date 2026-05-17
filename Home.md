@@ -67,6 +67,16 @@ the CLOUD SERVICES + BUSINESS TOOLS
 | Apache Cordova  | Older native bridge            |
 | Appflow         | Ionic cloud deployment service |
 
+## Which One Should You Focus On?
+You should focus mainly on: `ionicframework.com`
+
+especially:
+- Ionic + Angular
+- Capacitor
+- API integration
+- JWT authentication
+- mobile UI design
+
 ## References:
 1. https://en.wikipedia.org/wiki/Ionic_(mobile_app_framework)
 1. https://github.com/ionic-team/ionic-framework
