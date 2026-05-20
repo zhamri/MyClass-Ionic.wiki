@@ -16,3 +16,4 @@ npx cap init
 App Name: Super MAIK
 Package ID: my.maik.wakaf
 ```
+`capacitor.config.ts` will be created
