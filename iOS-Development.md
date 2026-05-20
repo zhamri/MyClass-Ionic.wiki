@@ -37,5 +37,6 @@ npx cap run ios
 
 ## References:
 1. https://ionicframework.com/docs/developing/ios
+1. https://capacitorjs.com/
 1. https://capacitorjs.com/docs/ios
 1. https://capacitorjs.com/docs/getting-started/environment-setup#ios-requirements
