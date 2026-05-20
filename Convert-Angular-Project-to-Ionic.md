@@ -41,6 +41,8 @@ npm install -g @ionic/cli
 Check:
 ```
 ionic -v
+
+7.2.1 (my current version)
 ```
 
 ## 4. Install Ionic Angular Package
